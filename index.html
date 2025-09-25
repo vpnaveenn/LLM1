@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pinterest Ad Prompt Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Pinterest Ad Prompt Generator</h1>
+        <form id="ad-form">
+            <label for="product-name">Product/Service Name:</label>
+            <input type="text" id="product-name" required>
+
+            <label for="target-audience">Target Audience:</label>
+            <input type="text" id="target-audience" required>
+
+            <label for="key-feature">Key Feature/Benefit:</label>
+            <input type="text" id="key-feature" required>
+
+            <label for="call-to-action">Call to Action:</label>
+            <input type="text" id="call-to-action" placeholder="e.g., Shop Now, Learn More" required>
+
+            <label for="tone-of-voice">Tone of Voice:</label>
+            <select id="tone-of-voice">
+                <option value="Friendly">Friendly</option>
+                <option value="Professional">Professional</option>
+                <option value="Playful">Playful</option>
+                <option value="Inspirational">Inspirational</option>
+                <option value="Urgent">Urgent</option>
+            </select>
+
+            <button type="submit">Generate Prompt</button>
+        </form>
+        <div id="ad-output">
+            <h2>Generated Ad Copy</h2>
+            <div id="ad-title"></div>
+            <div id="ad-description"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
